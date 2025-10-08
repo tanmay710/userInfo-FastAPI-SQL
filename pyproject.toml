@@ -1,0 +1,27 @@
+[project]
+name = "4-fastapi-task1"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "tanmay710",email = "tanmaybagal20@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi (>=0.118.0,<0.119.0)",
+    "uvicorn (>=0.37.0,<0.38.0)",
+    "sqlalchemy (>=2.0.43,<3.0.0)",
+    "pymysql (>=1.1.2,<2.0.0)",
+    "pydantic (>=2.11.9,<3.0.0)",
+    "python-jose (>=3.5.0,<4.0.0)",
+    "email-validator (>=2.3.0,<3.0.0)",
+    "cryptography (>=46.0.1,<47.0.0)",
+    "passlib[bcrypt] (==1.7.4)",
+    "bcrypt (==4.3.0)",
+    "python-multipart (>=0.0.20,<0.0.21)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
